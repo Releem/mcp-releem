@@ -6,13 +6,6 @@ Releem MCP gives developers, DevOps engineers, and database administrators read-
 - **Explore database performance.** Compare collected metrics across time windows or find the queries that accounted for the most execution time.
 - **Investigate incidents.** Build a timeline from recorded events, configuration changes, and metrics to narrow down possible root causes.
 
-The [quickstart](#connect-a-client) uses Releem data to find the five queries with the most cumulative execution time over the past 24 hours and show their normalized SQL when available.
-
-<a name="detailed-guides"></a>
-
-- [Connect a client](#connect-a-client) to start an investigation.
-- [Look up a tool](#tools) to check arguments, units, limits, or permissions.
-
 ## Connect a client
 
 ### Hosted setup
