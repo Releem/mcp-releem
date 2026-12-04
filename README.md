@@ -251,10 +251,6 @@ To remove the integration, delete the client entry, remove its local
 credential configuration, and stop the local Compose project if you used one.
 Revoke the key separately if required.
 
-#### Sensitive reads
-
-Event, deadlock and task detail, plus all captured-session reads, require an administrator to set `RELEEM_MCP_SENSITIVE_DETAILS=true`. The default returns `sensitive_detail_disabled`. Even with access enabled, raw incident payloads, SQL and task output are omitted. An event-detail 404 can mean the summary has no stored payload.
-
 ### Diagnostic prompts and reference
 
 Four MCP prompts provide static guidance for existing read tools:
